@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SpeakStep | Speaking Confidence Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>SpeakStep</h1>
+    <p>Understand hesitation. Build speaking confidence.</p>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Student Speaking Confidence</h2>
+      <p>Insights from our student survey</p>
+    </section>
+
+    <section class="stats" id="stats">
+      <article class="card"><h3>Total Responses</h3><p id="total">—</p></article>
+      <article class="card"><h3>Students Hesitating</h3><p id="hesitation">—</p></article>
+      <article class="card"><h3>Average Confidence</h3><p id="confidence">—</p></article>
+    </section>
+
+    <section class="card">
+      <h2>Reasons Behind Speaking Hesitation</h2>
+      <div id="reasons"></div>
+    </section>
+
+    <section class="card">
+      <h2>Preferred Practice Environment</h2>
+      <div id="environments"></div>
+    </section>
+
+    <section class="card">
+      <h2>Confidence Distribution</h2>
+      <div id="confidenceChart"></div>
+    </section>
+
+    <section class="card">
+      <h2>Gradual Practice</h2>
+      <p id="gradual"></p>
+      <div class="pathway">
+        <span>Practice alone</span>
+        <span>Speak with a friend</span>
+        <span>Small group</span>
+        <span>Public speaking</span>
+      </div>
+      <p class="note">Suggested practice pathway based on survey preferences, not measured improvement.</p>
+    </section>
+
+    <p id="status">Loading survey data...</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

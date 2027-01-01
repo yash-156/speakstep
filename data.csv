@@ -1,0 +1,22 @@
+student_id,hesitation_frequency,hesitation_reasons,struggle_areas,practises_speaking_alone,soft_skills_class_attendance_intention,class_avoidance_reason,prefers_ai_practice_first,comfortable_practice_environment,confidence_score_1_to_5,believes_gradual_practice_would_help
+S01,Sometimes,Shyness; Language,Interviews; Presentations; GD; Conversations,No,No,"i dont like to attend , and second no one attends",Yes,Alone,3,Yes
+S02,Sometimes,Shyness; Judgement,Interviews; Conversations,Sometimes,Sometimes,Normally i don't like to attend,Yes,Friend,3,Yes
+S03,Yes,Judgement; Language,Interviews; Presentations; GD,Sometimes,No,Timing issues,Yes,Friend,2,Yes
+S04,Yes,Fear; Shyness; Judgement; Language,Interviews; Presentations; GD; Conversations,Sometimes,No,i do not like,Yes,Alone,1,Yes
+S05,Yes,Fear; Shyness; Judgement,Interviews; Presentations; GD,Sometimes,No,no one attends and beacuse of that i also,Maybe,Alone,3,Yes
+S06,Sometimes,Judgement,Interviews; Presentations; GD; Conversations,Yes,No,Idk,Maybe,Small group,2,Maybe
+S07,Yes,Shyness; Stammering,Interviews; Presentations,Yes,Sometimes,Casually i don't think so it's beneficial,Yes,Alone,3,Yes
+S08,Sometimes,Shyness; Judgement; Language,Interviews; Presentations; GD,No,No,dont like,Maybe,Friend,3,Yes
+S09,Sometimes,Fear,Interviews; Presentations; GD,No,No,Fear of being judged by friends or someone else,Yes,Small group,3,Yes
+S10,Sometimes,Shyness; Judgement,Presentations; Randomly in difficult words,Sometimes,Sometimes,Timings issue,Yes,Friend,4,Yes
+S11,Sometimes,Fear; Judgement,Interviews,Sometimes,No,"i dont like , i hesistate",Yes,Friend,4,Yes
+S12,Yes,Shyness; Judgement,Interviews; Presentations,No,Sometimes,i dont like and also my friends,Maybe,Friend,3,Yes
+S13,Yes,Fear; Shyness; Judgement,Interviews; Presentations; GD,No,No,no one attends,Maybe,Friend,3,Yes
+S14,Sometimes,Fear; Shyness,Interviews,Sometimes,No,not interested,Yes,Alone,3,Yes
+S15,Sometimes,Fear,Interviews,No,No,i dont like to,Yes,Friend,2,Yes
+S16,Sometimes,Shyness,Interviews; Presentations,Sometimes,No,not interested,Maybe,Friend,3,Yes
+S17,Sometimes,Fear; Judgement,Interviews; Presentations,Sometimes,Sometimes,i dont like to,Maybe,Friend,4,Yes
+S18,Sometimes,Shyness; Judgement,Presentations; GD,Sometimes,Sometimes,"tired and lack of time , interest",Yes,Alone,4,Yes
+S19,No,Shyness,Interviews,Sometimes,Sometimes,lack of interest,Maybe,Small group,4,Yes
+S20,Sometimes,Fear; Shyness,Interviews; Presentations; GD,Sometimes,No,not interested in taking,Maybe,Alone,3,Maybe
+S21,Sometimes,Fear; Judgement; Stammering,Interviews; Presentations; GD; Conversations,Yes,Sometimes,sometimes attend,Yes,Friend,4,Yes
